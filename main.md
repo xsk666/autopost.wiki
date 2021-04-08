@@ -1,13 +1,13 @@
 # 这里是自动打卡项目的部署教程
 
 1. 首先打开自动打卡项目的主界面->[自动打卡](https://github.com/xsk666/autopost)  
-   ![项目的主界面](img/1.png)
+   ![项目的主界面](https://github.com/xsk666/autopost/blob/master/course/img/1.png)
    在右上角可以找到Star和Fork（如图）  
    (如果你***很喜欢***此项目，给一个***Star***吧(球球了))
 
 2. 点击***Fork***，然后等待网页跳转完成
 
-3. 修改main文件夹里的[`users.json`](../main/users.json)
+3. 修改main文件夹里的[`users.json`](https://github.com/xsk666/autopost/blob/master/main/users.json)
    ![修改json](img/2.png)  
    先将原来的信息删除，然后按照下面的格式重新填写此文件
 
@@ -40,21 +40,21 @@
    ![key](img/3.png)
 
 5. 修改index.py  
-   打开[`index.py`](../main/index.py)   
+   打开[`index.py`](https://github.com/xsk666/autopost/blob/master/main/index.py)   
    可以在函数名为qq(第16行)内看到qmsg变量  
    将其修改为你的key即可
 
 6. 修改test.yml  
-   打开[test.yml](../.github/workflows/test.yml)
+   打开[test.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test.yml)
    删除30行之后的内容
    ![test.yml](./img/4.png)
 
 
 7. 删除一些东西
    ![图片](img/5.png)
-   * 删除[test](../test)文件夹
-   * 删除[test2.yml](../.github/workflows/test2.yml)
-   * 删除[helper.py](../main/helper.py)
+   * 删除[test](https://github.com/xsk666/autopost/blob/master/test)文件夹
+   * 删除[test2.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test2.yml)
+   * 删除[helper.py](https://github.com/xsk666/autopost/blob/master/main/helper.py)
 
 8. 开启Actions  
    点击绿色的按钮
@@ -74,7 +74,7 @@
      ![日志](./img/12.png)
 
 9. 关于定时  
-   打开[test.yml](../.github/workflows/test.yml)  
+   打开[test.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test.yml)  
    可以看到第六行如下
    ```
    - cron: '59 15 * * *'
