@@ -8,7 +8,7 @@
 2. 点击***Fork***，然后等待网页跳转完成
 
 3. 修改main文件夹里的[`users.json`](https://github.com/xsk666/autopost/blob/master/main/users.json)
-   ![修改json](img/2.png)  
+   ![修改json](https://github.com/xsk666/autopost/tree/master/course/img/2.png)  
    先将原来的信息删除，然后按照下面的格式重新填写此文件
 
 ```
@@ -37,7 +37,7 @@
    网站传送->https://qmsg.zendee.cn/me.html#/login  
    登陆后选择一个qmsg机器人，并添加其为QQ好友  
    在KEY选项卡得到并复制key
-   ![key](img/3.png)
+   ![key](https://github.com/xsk666/autopost/tree/master/course/img/3.png)
 
 5. 修改index.py  
    打开[`index.py`](https://github.com/xsk666/autopost/blob/master/main/index.py)   
@@ -47,31 +47,31 @@
 6. 修改test.yml  
    打开[test.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test.yml)
    删除30行之后的内容
-   ![test.yml](./img/4.png)
+   ![test.yml](https://github.com/xsk666/autopost/tree/master/course/img/4.png)
 
 
 7. 删除一些东西
-   ![图片](img/5.png)
+   ![图片](https://github.com/xsk666/autopost/tree/master/course/img/5.png)
    * 删除[test](https://github.com/xsk666/autopost/blob/master/test)文件夹
    * 删除[test2.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test2.yml)
    * 删除[helper.py](https://github.com/xsk666/autopost/blob/master/main/helper.py)
 
 8. 开启Actions  
    点击绿色的按钮
-   ![Actions](./img/6.png)  
+   ![Actions](https://github.com/xsk666/autopost/tree/master/course/img/6.png)  
    按下图顺序开启workflow即可
-   ![Actions](./img/7.png)  
+   ![Actions](https://github.com/xsk666/autopost/tree/master/course//img/7.png)  
    按下图顺序进行一次手动触发打卡  
    然后刷新一下，稍等actions运行  
-   ![测试](./img/8.png)
+   ![测试](https://github.com/xsk666/autopost/tree/master/course//img/8.png)
    * 下图为正在进行的样子
-     ![正在进行](./img/9.png)
+     ![正在进行](https://github.com/xsk666/autopost/tree/master/course/img/9.png)
    * 下图为成功的样子  
-     ![成功](./img/10.png)
+     ![成功](https://github.com/xsk666/autopost/tree/master/course/img/10.png)
    * 下图为错误的样子  
-     ![错误](./img/11.png)
+     ![错误](https://github.com/xsk666/autopost/tree/master/course/img/11.png)
    * 点进actions即可查看具体日志
-     ![日志](./img/12.png)
+     ![日志](https://github.com/xsk666/autopost/tree/master/course/img/12.png)
 
 9. 关于定时  
    打开[test.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test.yml)  
@@ -84,7 +84,7 @@
    经过长时间测试，此定时器具体运行时间为凌晨00:30左右
 
    自定义定时方法如下  
-   ![定时](./img/cron.png)
+   ![定时](https://github.com/xsk666/autopost/tree/master/course/img/cron.png)
 
 ### 写在最后
 
