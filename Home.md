@@ -61,8 +61,8 @@
 
 ---
 
-1. 删除一些东西
-   ![图片](img/5.png)
+7. 删除一些东西
+   ![图片](https://github.com/xsk666/autopost/blob/master/course/img/5.png)
 	* 删除[test](https://github.com/xsk666/autopost/blob/master/test)文件夹
 	* 删除[test2.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test2.yml)
 	* 删除[helper.py](https://github.com/xsk666/autopost/blob/master/main/helper.py)
@@ -71,9 +71,9 @@
 
 8. 开启Actions  
    点击绿色的按钮
-   ![Actions](https://github.com/xsk666/autopost/blob/master/course//img/6.png)  
+   ![Actions](https://github.com/xsk666/autopost/blob/master/course/img/6.png)  
    按下图顺序开启workflow即可
-   ![Actions](https://github.com/xsk666/autopost/blob/master/course//img/7.png)  
+   ![Actions](https://github.com/xsk666/autopost/blob/master/course/img/7.png)  
    按下图顺序进行一次手动触发打卡  
    然后刷新一下，稍等actions运行  
    ![测试](https://github.com/xsk666/autopost/blob/master/course/img/8.png)
