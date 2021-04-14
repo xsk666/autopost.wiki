@@ -1,7 +1,7 @@
 # 这里是自动打卡项目的部署教程
 
 1. 首先打开自动打卡项目的主界面->[自动打卡](https://github.com/xsk666/autopost)  
-   ![项目的主界面](img/项目界面.png)
+   ![项目的主界面](https://github.com/xsk666/autopost/blob/master/course/img/项目界面.png)
    在右上角可以找到Star和Fork（如图）  
    (如果你***很喜欢***此项目，给一个***Star***吧(球球了))
 
@@ -13,7 +13,7 @@
 
 3. 修改main文件夹里的[`users.json`](../main/users.json)
    ![修改json](https://github.com/xsk666/autopost/blob/master/course/img/用户数据.png)  
-   先将原来的信息删除，然后按照下面的格式修改此文件
+   按照下面的格式修改此文件
 
    ```
    [
@@ -62,13 +62,13 @@
    ![Actions](https://github.com/xsk666/autopost/blob/master/course/img/开启workflow.png)  
    按下图顺序进行一次手动触发打卡  
    然后刷新一下，稍等actions运行  
-   ![测试](https://github.com/xsk666/autopost/blob/master/course/img/Run Workflow.png)
+   ![测试](https://github.com/xsk666/autopost/blob/master/course/img/RunWorkflow.png)
 	* 下图为正在进行的样子
 	  ![正在进行](https://github.com/xsk666/autopost/blob/master/course/img/running.png)
 	* 下图为成功的样子  
-	  ![成功](https://github.com/xsk666/autopost/blob/master/course/img/run ok.png)
+	  ![成功](https://github.com/xsk666/autopost/blob/master/course/img/runok.png)
 	* 下图为错误的样子  
-	  ![错误](https://github.com/xsk666/autopost/blob/master/course/img/run failed.png)
+	  ![错误](https://github.com/xsk666/autopost/blob/master/course/img/runfailed.png)
 	* 点进actions即可查看具体日志
 	  ![日志](https://github.com/xsk666/autopost/blob/master/course/img/日志.png)
 
