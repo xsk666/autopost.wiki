@@ -1,7 +1,7 @@
 # 这里是自动打卡项目的部署教程
 
 1. 首先打开自动打卡项目的主界面->[自动打卡](https://github.com/xsk666/autopost)  
-   ![项目的主界面](https://github.com/xsk666/autopost/blob/master/course/img/1.png)
+   ![项目的主界面](img/项目界面.png)
    在右上角可以找到Star和Fork（如图）  
    (如果你***很喜欢***此项目，给一个***Star***吧(球球了))
 
@@ -11,8 +11,8 @@
 
 ---
 
-3. 修改main文件夹里的[`users.json`](https://github.com/xsk666/autopost/blob/master/main/users.json)
-   ![修改json](https://github.com/xsk666/autopost/blob/master/course/img/2.png)  
+3. 修改main文件夹里的[`users.json`](../main/users.json)
+   ![修改json](https://github.com/xsk666/autopost/blob/master/course/img/用户数据.png)  
    先将原来的信息删除，然后按照下面的格式修改此文件
 
    ```
@@ -20,13 +20,13 @@
       {
          "name": "姓名",
          "stucode": "学号",
-         "password": "密码（可以和学号一样）",
+         "password": "密码",
          "enable": "true"
       },
       {
          "name": "姓名2",
          "stucode": "学号",
-         "password": "密码（可以和学号一样）",
+         "password": "密码",
          "enable": "true"
       }
    ]
@@ -43,53 +43,39 @@
    网站传送->https://qmsg.zendee.cn/me.html#/login  
    登陆后选择一个qmsg机器人，并添加其为QQ好友  
    在KEY选项卡得到并复制key
-   ![key](https://github.com/xsk666/autopost/blob/master/course/img/3.png)
+   ![key](https://github.com/xsk666/autopost/blob/master/course/img/qmsg.png)
 
 ---
 
 5. 修改index.py  
-   打开[`index.py`](https://github.com/xsk666/autopost/blob/master/main/index.py)   
-   可以在函数名为qq(第16行)内看到qmsg变量  
+   打开[`index.py`](../main/index.py)   
+   可以在函数名为qq(第15行)内看到qmsg变量  
    将其修改为你的key即可
 
----
-
-6. 修改test.yml  
-   打开[test.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test.yml)
-   删除30行之后的内容
-   ![test.yml](https://github.com/xsk666/autopost/blob/master/course//img/4.png)
 
 ---
 
-7. 删除一些东西
-   ![图片](https://github.com/xsk666/autopost/blob/master/course/img/5.png)
-	* 删除[test](https://github.com/xsk666/autopost/blob/master/test)文件夹
-	* 删除[test2.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test2.yml)
-	* 删除[helper.py](https://github.com/xsk666/autopost/blob/master/main/helper.py)
-
----
-
-8. 开启Actions  
+6. 开启Actions  
    点击绿色的按钮
-   ![Actions](https://github.com/xsk666/autopost/blob/master/course/img/6.png)  
+   ![Actions](https://github.com/xsk666/autopost/blob/master/course/img/Actions.png)  
    按下图顺序开启workflow即可
-   ![Actions](https://github.com/xsk666/autopost/blob/master/course/img/7.png)  
+   ![Actions](https://github.com/xsk666/autopost/blob/master/course/img/开启workflow.png)  
    按下图顺序进行一次手动触发打卡  
    然后刷新一下，稍等actions运行  
-   ![测试](https://github.com/xsk666/autopost/blob/master/course/img/8.png)
+   ![测试](https://github.com/xsk666/autopost/blob/master/course/img/Run Workflow.png)
 	* 下图为正在进行的样子
-	  ![正在进行](https://github.com/xsk666/autopost/blob/master/course/img/9.png)
+	  ![正在进行](https://github.com/xsk666/autopost/blob/master/course/img/running.png)
 	* 下图为成功的样子  
-	  ![成功](https://github.com/xsk666/autopost/blob/master/course/img/10.png)
+	  ![成功](https://github.com/xsk666/autopost/blob/master/course/img/run ok.png)
 	* 下图为错误的样子  
-	  ![错误](https://github.com/xsk666/autopost/blob/master/course/img/11.png)
+	  ![错误](https://github.com/xsk666/autopost/blob/master/course/img/run failed.png)
 	* 点进actions即可查看具体日志
-	  ![日志](https://github.com/xsk666/autopost/blob/master/course/img/12.png)
+	  ![日志](https://github.com/xsk666/autopost/blob/master/course/img/日志.png)
 
 ---
 
-9. 关于定时  
-   打开[test.yml](https://github.com/xsk666/autopost/blob/master/.github/workflows/test.yml)  
+7. 关于定时  
+   打开[test.yml](../.github/workflows/test.yml)  
    可以看到第六行如下
    ```
    - cron: '59 15 * * *'
@@ -103,11 +89,11 @@
 
 ---
 
-10. 关于外校
+8. 关于外校
 	1. 首先确定你的学校打卡部分是不是与以下图片***相似***  
-	   ![图标](https://github.com/xsk666/autopost/blob/master/course/img/13.jpg)  
-	   ![图标](https://github.com/xsk666/autopost/blob/master/course/img/14.jpg)  
-	   ![图标](https://github.com/xsk666/autopost/blob/master/course/img/15.jpg)
+	   ![图标](https://github.com/xsk666/autopost/blob/master/course/img/健康打卡图标.jpg)  
+	   ![图标](https://github.com/xsk666/autopost/blob/master/course/img/健康打卡历史.jpg)  
+	   ![图标](https://github.com/xsk666/autopost/blob/master/course/img/健康打卡问卷.jpg)
 	
 	* 如果***相似***，那么恭喜你可以正常使用此项目  
 	  你的学校与我的学校（滁州学院）使用的是同一种打卡
@@ -122,7 +108,7 @@
 	
 	3. 在确定成功登录后，修改`index.py`和`users.json`  
 	   因为开发者为滁州学院学生，所以此项目默认登录到滁州学院的打卡平台  
-	   外校同学请在修改[`index.py`](https://github.com/xsk666/autopost/blob/master/main/index.py)第45行的domain编码  
+	   外校同学请在修改[`index.py`](../main/index.py)第45行的domain编码  
 	   domain编码在此处查看->(https://api.weishao.com.cn/login/api/school)
 		* 示例 可以在上述网页的内容中找到你的学校，格式如下
 		   ```
@@ -130,7 +116,7 @@
 		   ```
 		  domain之后的`chzu`即为滁州学院的domain编码
 
-	   找到[`index.py`](https://github.com/xsk666/autopost/blob/master/main/index.py)第45行，修改即可
+	   找到[`index.py`](../main/index.py)第45行，修改即可
 	   ```
 	   # 如果用户(users.json)填写含有schoolcode则设为对应学校
 	   # 否则设为滁州学院（外校同学设置为自己学校domain编码）
