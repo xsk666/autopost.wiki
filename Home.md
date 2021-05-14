@@ -52,7 +52,6 @@
    可以在函数名为qq(第15行)内看到qmsg变量  
    将其修改为你的key即可
 
-
 ---
 
 6. 开启Actions  
@@ -74,21 +73,6 @@
 
 ---
 
-7. 关于定时  
-   打开[test.yml](../.github/workflows/test.yml)  
-   可以看到第六行如下
-   ```
-   - cron: '59 15 * * *'
-   ```
-   建议不要调整该时间，此时间已是很合理的时间   
-   (因为github免费用户的actions是需要排队的)  
-   经过长时间测试，此定时器具体运行时间为凌晨00:30左右
-
-   自定义定时方法如下  
-   ![定时](https://github.com/xsk666/autopost/blob/master/course/img/cron.png)
-
-
----
 
 ### 写在最后
 
