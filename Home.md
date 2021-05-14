@@ -48,7 +48,7 @@
 ---
 
 5. 修改index.py  
-   打开[`index.py`](../main/index.py)   
+   打开[`index.py`](../blob/master/main/index.py)   
    可以在函数名为qq(第15行)内看到qmsg变量  
    将其修改为你的key即可
 
