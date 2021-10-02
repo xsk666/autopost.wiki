@@ -7,8 +7,8 @@
 
 ---
 
-2. 点击***Fork***，然后等待网页跳转完成
-
+2. 点击***Use this template***，然后等待网页跳转完成  
+如图所示,完成操作![](https://github.com/xsk666/autopost/blob/master/course/img/创建仓库.png)  
 ---
 
 3. 修改main文件夹里的[`users.json`](../main/users.json)
@@ -33,6 +33,17 @@
    ```
 
    注意事项
+        * 只有一个用户的话，删除姓名2那一整段。即只留下
+	```
+	[
+            {
+		"name": "姓名",
+		"stucode": "学号",
+		"password": "密码",
+		"enable": "true"
+	    }
+	]
+	```
 	* 外校同学看看第8条，关于domain的示例
 	* 每个人信息分开填写，用`{}`包住，一个`{}`完成后在其后加入`,`
 	* 最后一个人的信息之后的`}`不需要带`,`
