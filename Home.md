@@ -3,7 +3,7 @@
 1. 首先打开自动打卡项目的主界面->[自动打卡](https://github.com/xsk666/autopost)  
    ![项目的主界面](https://github.com/xsk666/autopost/blob/master/course/img/项目界面.png)
    在右上角可以找到Star和Fork（如图）  
-   (如果你***很喜欢***此项目，给一个***Star***吧(球球了))
+   (如果你***很喜欢***此项目，给一个***Star***吧(谢谢啦))
 
 ---
 
@@ -11,26 +11,33 @@
 如图所示,完成操作![](https://github.com/xsk666/autopost/blob/master/course/img/创建仓库.png)  
 ---
 
-3. 修改main文件夹里的[`users.json`](../main/users.json)
+3. 修改main文件夹里的[`users.json`](https://github.com/xsk666/autopost/blob/master/main/users.json)
    ![修改json](https://github.com/xsk666/autopost/blob/master/course/img/用户数据.png)  
    按照下面的格式修改此文件
 
-   ```
+    ```
    [
       {
          "name": "姓名",
          "stucode": "学号",
          "password": "密码",
-         "enable": "true"
+         "schoolcode": "学校代码"
       },
       {
          "name": "姓名2",
          "stucode": "学号",
          "password": "密码",
-         "enable": "true"
+         "schoolcode": "学校代码"
       }
    ]
    ```
+	关于schoolode  
+	也就是domain编码，在此处查看->(https://api.weishao.com.cn/login/api/school)  
+	* 示例 可以在上述网页的内容中找到你的学校，格式如下  
+		```
+		{"name":"滁州学院","domain":"chzu","pinyin":"chuzhouxueyuan"}
+		```
+		domain之后的`chzu`即为滁州学院的domain编码
 
    注意事项  
         * 只有一个用户的话，删除姓名2那一整段。即只留下
@@ -40,7 +47,7 @@
 		"name": "姓名",
 		"stucode": "学号",
 		"password": "密码",
-		"enable": "true"
+   		"schoolcode": "学校代码"
 	    }
 	]
 	```
@@ -59,8 +66,8 @@
 ---
 
 5. 修改index.py  
-   打开[`index.py`](../blob/master/main/index.py)   
-   可以在函数名为qq(第15行)内看到qmsg变量  
+   打开[`index.py`](https://github.com/xsk666/autopost/blob/master/main/index.py)   
+   可以在函数名为qq(第12行)内看到qmsg变量  
    将其修改为你的key即可
 
 ---
